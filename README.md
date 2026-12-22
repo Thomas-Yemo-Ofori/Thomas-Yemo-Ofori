@@ -1,49 +1,95 @@
 # Thomas Yemo Ofori
 
-I build and run infrastructure, and I came to it from financial risk. Most of my work sits
-where those overlap: systems that have to be correct under failure, and where the cost of
-being wrong is measurable.
+**DevOps and Cloud Engineer**
 
-Currently finishing a master's in strategic corporate finance at HSE University in Moscow,
-with a thesis on M&A diversification and financial resilience in BRICS markets. Before that I
-led enterprise risk management at Margins ID Systems in Accra.
+I build cloud infrastructure on AWS with Terraform, package applications with Docker and
+Kubernetes, and automate delivery with CI/CD pipelines.
 
-## What I work on
-
-Distributed systems that ingest data from unreliable sources and have to stay correct anyway.
-The problems I find interesting are the ones where the obvious design loses data quietly:
-acknowledgement ordering, idempotent writes under at-least-once delivery, and what a system
-does when the network it depends on is the thing that failed.
-
-On the finance side: quantitative risk modelling, Monte Carlo and loss-distribution methods,
-econometric work in Python and R, and automating the reporting that usually gets done by hand.
-
-## Selected projects
-
-**[tro-tro-tracker](https://github.com/Thomas-Yemo-Ofori/tro-tro-tracker)** — Real-time
-tracking and arrival prediction for Ghana's minibus network. GPS trackers report over TCP;
-riders get live positions through an app, or through USSD and SMS without a data plan. The
-design documents the parts that are genuinely hard: withholding the tracker acknowledgement
-until the stream has durably accepted a batch, hysteresis in route matching where corridors
-share road, and a dwell model at terminals because tro-tros leave when full rather than on a
-timetable. Python, FastAPI, Redis, PostgreSQL, Kubernetes, Terraform on AWS.
-
-**[ai-code-security-agent](https://github.com/Thomas-Yemo-Ofori/ai-code-security-agent)** —
-Automated security review for pull requests. Semgrep, Trivy and Gitleaks do detection; an LLM
-triages the combined output, ranks findings by exploitability, marks likely false positives
-and proposes fixes. Reports to the PR, Slack and email. FastAPI, Docker, Kubernetes,
-Terraform, with a CI pipeline that scans the image it just built before pushing it.
-
-Earlier infrastructure work is in `prod-level-deployment`, `Three_Tier_Architecture` and
-`three-tier-tf-project`. Some finance and risk projects are private; happy to walk through
-them on request.
+[Email](mailto:thomasofori74@gmail.com) · [Medium](https://medium.com/@thomasofori74)
 
 ## Tools
 
-Terraform, Kubernetes, Docker, GitHub Actions, Jenkins, Ansible, AWS, Prometheus and Grafana,
-Python, Bash, PostgreSQL, Redis.
+<table>
+  <tr>
+    <td><b>Cloud</b></td>
+    <td>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="" width="28" height="28" align="absmiddle" /> AWS&nbsp;&nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/azure/azure-original.svg" alt="" width="28" height="28" align="absmiddle" /> Azure&nbsp;&nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/googlecloud/googlecloud-original.svg" alt="" width="28" height="28" align="absmiddle" /> Google Cloud&nbsp;&nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td><b>Infrastructure as code</b></td>
+    <td>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/terraform/terraform-original.svg" alt="" width="28" height="28" align="absmiddle" /> Terraform&nbsp;&nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/ansible/ansible-original.svg" alt="" width="28" height="28" align="absmiddle" /> Ansible&nbsp;&nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td><b>Containers</b></td>
+    <td>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/docker/docker-original.svg" alt="" width="28" height="28" align="absmiddle" /> Docker&nbsp;&nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/kubernetes/kubernetes-original.svg" alt="" width="28" height="28" align="absmiddle" /> Kubernetes&nbsp;&nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td><b>CI/CD and code quality</b></td>
+    <td>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/githubactions/githubactions-original.svg" alt="" width="28" height="28" align="absmiddle" /> GitHub Actions&nbsp;&nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/jenkins/jenkins-original.svg" alt="" width="28" height="28" align="absmiddle" /> Jenkins&nbsp;&nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/sonarqube/sonarqube-original.svg" alt="" width="28" height="28" align="absmiddle" /> SonarQube&nbsp;&nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td><b>Monitoring and logging</b></td>
+    <td>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/prometheus/prometheus-original.svg" alt="" width="28" height="28" align="absmiddle" /> Prometheus&nbsp;&nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/grafana/grafana-original.svg" alt="" width="28" height="28" align="absmiddle" /> Grafana&nbsp;&nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/kibana/kibana-original.svg" alt="" width="28" height="28" align="absmiddle" /> Kibana&nbsp;&nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td><b>Systems and scripting</b></td>
+    <td>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/linux/linux-original.svg" alt="" width="28" height="28" align="absmiddle" /> Linux&nbsp;&nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/bash/bash-original.svg" alt="" width="28" height="28" align="absmiddle" /> Bash&nbsp;&nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/python/python-original.svg" alt="" width="28" height="28" align="absmiddle" /> Python&nbsp;&nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/git/git-original.svg" alt="" width="28" height="28" align="absmiddle" /> Git&nbsp;&nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td><b>Web and data</b></td>
+    <td>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/nginx/nginx-original.svg" alt="" width="28" height="28" align="absmiddle" /> Nginx&nbsp;&nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/mysql/mysql-original.svg" alt="" width="28" height="28" align="absmiddle" /> MySQL&nbsp;&nbsp;&nbsp;
+    </td>
+  </tr>
+</table>
 
-## Elsewhere
+## Projects
 
-- Writing: [medium.com/@thomasofori74](https://medium.com/@thomasofori74)
-- Email: thomasofori74@gmail.com
+### [Three-tier architecture on AWS](https://github.com/Thomas-Yemo-Ofori/Three_Tier_Architecture)
+
+Web, application and database tiers across two availability zones, written in Terraform.
+
+- Public and private subnets, with a NAT gateway in each zone
+- Auto scaling groups behind load balancers for the web and application tiers
+- Encrypted RDS MySQL with no public access, and a bastion host for admin access
+- GitHub Actions pipeline that gets its AWS access through an assumed role
+
+`Terraform` `AWS` `GitHub Actions`
+
+### AI code security agent
+
+Reviews pull requests for vulnerabilities. Semgrep, Trivy and Gitleaks scan the code, then an
+LLM ranks the findings, marks likely false positives and suggests fixes. Reports go to the pull
+request, Slack and email. Private repository, walkthrough on request.
+
+`Python` `FastAPI` `Docker` `Kubernetes` `Terraform`
+
+### Tro-tro tracker (in development)
+
+Live vehicle tracking and arrival times for Ghana's minibus network, using GPS trackers fitted
+to the vehicles and a backend designed for AWS. Private repository.
+
+`Python` `Redis` `PostgreSQL` `Kubernetes` `Terraform`
